@@ -49,22 +49,22 @@ test_case(tc08, ['an', 'tìm', 'quyển', 'báo'], []).
 test_case(tc09, ['an', 'tìm', 'quyển', 'sách'],
     [s(np(pn('an')), vp(v('tìm'), np(un('quyển'), n('sách'))))]).
 
-% Cap 3 - AdvType: 'rất' (degree_adverb) khong dung truoc dong tu 'đọc'
+% Cap 3 - Deg/AdvF: 'rất' (degree_adverb) khong dung truoc dong tu 'đọc'
 test_case(tc10, ['lan', 'rất', 'đọc', 'sách'], []).
 test_case(tc11, ['lan', 'đang', 'đọc', 'sách'],
     [s(np(pn('lan')), vp(advp(adv('đang')), v('đọc'), np(n('sách'))))]).
 
-% Cap 4 - Kind: danh tu xung ho 'anh' chi di voi NP chi nguoi
+% Cap 4 - Sem: danh tu xung ho 'anh' chi di voi NP chi nguoi
 test_case(tc12, ['anh', 'sách', 'đang', 'nghỉ'], []).
 test_case(tc13, ['anh', 'sinh viên', 'đang', 'nghỉ'],
     [s(np(n('anh'), np(n('sinh viên'))), vp(advp(adv('đang')), v('nghỉ')))]).
 
-% Cap 5 - Kind: chu ngu phai chi nguoi (sai trat tu chu ngu - tan ngu)
+% Cap 5 - Sem: chu ngu phai chi nguoi (sai trat tu chu ngu - tan ngu)
 test_case(tc14, ['sách', 'mượn', 'minh'], []).
 test_case(tc15, ['minh', 'mượn', 'sách'],
     [s(np(pn('minh')), vp(v('mượn'), np(n('sách'))))]).
 
-% Cap 6 - Kind: tan ngu khong duoc la danh tu chi noi chon (thieu gioi tu)
+% Cap 6 - Sem: tan ngu khong duoc la danh tu chi noi chon (thieu gioi tu)
 test_case(tc16, ['an', 'học', 'nhà'], []).
 test_case(tc17, ['an', 'học', 'ở', 'nhà'],
     [s(np(pn('an')), vp(v('học'), pp(p('ở'), np(n('nhà'))))),

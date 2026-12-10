@@ -1,0 +1,19 @@
+{
+  "hoc_phan": "Ngôn ngữ học máy tính",
+  "lop": "[Mã lớp]",
+  "hoc_ky": "HK1 / 2026–2027",
+  "members": [
+    {
+      "name": "[Họ và tên]",
+      "mssv": "[MSSV]",
+      "work": "[Phần việc đã thực hiện]",
+      "evidence": "[Minh chứng: tệp, luật, mã câu, mục báo cáo]"
+    },
+    {
+      "name": "[Họ và tên]",
+      "mssv": "[MSSV]",
+      "work": "[Phần việc đã thực hiện] (xoá thành viên này nếu làm một mình)",
+      "evidence": "[Minh chứng]"
+    }
+  ]
+}

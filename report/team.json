@@ -1,19 +1,19 @@
 {
   "hoc_phan": "Ngôn ngữ học máy tính",
-  "lop": "[Mã lớp]",
+  "lop": "DCT123C3",
   "hoc_ky": "HK1 / 2026–2027",
   "members": [
     {
-      "name": "[Họ và tên]",
-      "mssv": "[MSSV]",
-      "work": "[Phần việc đã thực hiện]",
-      "evidence": "[Minh chứng: tệp, luật, mã câu, mục báo cáo]"
+      "name": "Nguyễn Thanh Bình",
+      "mssv": "3123411036",
+      "work": "Viết văn phạm CFG cho H1–H5 và chuyển sang DCG: luật S, NP, VP, viết lại luật đệ quy trái của NP, thiết kế các tham số phụ (Subcat, Sem, CdOk, Deg/AdvF, HasPP). Phân tích lỗi văn phạm và sửa mơ hồ giả. Viết Mục 2 và Mục 5 của báo cáo.",
+      "evidence": "grammar.pl (luật C1–C56, bare_np C10–C13, vp C21–C44, vp_bare); cặp kiểm thử tc06–tc13, tc20–tc21; báo cáo Mục 2.2–2.4, Mục 5."
     },
     {
-      "name": "[Họ và tên]",
-      "mssv": "[MSSV]",
-      "work": "[Phần việc đã thực hiện] (xoá thành viên này nếu làm một mình)",
-      "evidence": "[Minh chứng]"
+      "name": "Nguyễn Hoàng Tín",
+      "mssv": "3123411299",
+      "work": "Xây dựng dữ liệu: chọn câu gốc, áp sáu phép biến đổi và viết cây chuẩn cho 24 câu phái sinh; viết bộ kiểm thử gồm câu mơ hồ và cặp chuỗi sai – câu đối chứng. Chạy đối chiếu kết quả, kiểm tra độ bền, đóng gói bài nộp. Viết Mục 1, 3, 4, 6 và các phụ lục.",
+      "evidence": "derived.pl (24 bản ghi, ví dụ s09_neg, s02_loc); tests.pl (tc01–tc05, tc14–tc19); báo cáo Mục 1, 3, 4, 6, Phụ lục A–C."
     }
   ]
 }

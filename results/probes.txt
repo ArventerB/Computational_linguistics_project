@@ -1,0 +1,64 @@
+ok p01 [ADVP + NEG] lan đã không đọc sách  K=1 N=1 M=1
+ok p02 [det những + un + adj] các giảng viên đã xem những cuốn tạp chí mới  K=1 N=1 M=1
+ok p03 [mỗi + cd + un] mỗi sinh viên mượn một quyển sách  K=1 N=1 M=1
+ok p04 [time + intr + PP] tối qua , an làm việc ở nhà  K=2 N=2 M=2
+ok p05 [neg + cd un adj] thủ thư đó chưa tìm ba tờ báo cũ  K=1 N=1 M=1
+ok p06 [rất thích VP + PP] minh rất thích đọc báo ở nhà  K=2 N=2 M=2
+ok p07 [neg + thích + VP nội động] anh ấy không thích nghỉ  K=1 N=1 M=1
+ok p08 [cd + danh từ không có đơn vị] nam làm hai bài  K=1 N=1 M=1
+ok p09 [cd + danh từ chỉ người] hai sinh viên đang đọc sách  K=1 N=1 M=1
+ok p10 [chủ ngữ có adjp] giảng viên mới đang xem máy tính  K=1 N=1 M=1
+ok p11 [tân ngữ là tên riêng] minh tìm lan  K=1 N=1 M=1
+ok p12 [adj + dem không đơn vị] lan đọc sách mới này  K=1 N=1 M=1
+ok p13 [un + rất adj + dem] an tìm cuốn sách rất hay đó  K=1 N=1 M=1
+ok p14 [time + det + intr + PP trong] hôm qua , các thủ thư đã làm việc trong thư viện  K=2 N=2 M=2
+ok p15 [thích ngoại động] lan thích sách  K=1 N=1 M=1
+ok p16 [rất thích ngoại động] lan rất thích sách  K=1 N=1 M=1
+ok p17 [ADVP + NEG + PP] minh đã không mượn sách ở thư viện  K=2 N=2 M=2
+ok p18 [time + det + dem + intr] sáng nay , những sinh viên này học  K=1 N=1 M=1
+ok p19 [anh + tên riêng] anh nam đang đọc sách  K=1 N=1 M=1
+ok p20 [đang thích + VP ngoại động] các giảng viên đang thích xem tạp chí  K=1 N=1 M=1
+ok p21 [anh + adj + dem] anh giảng viên mới đó đang nghỉ  K=1 N=1 M=1
+ok p22 [det + un + dem] lan đã trả các cuốn tạp chí này  K=1 N=1 M=1
+ok p23 [time + neg + thích + PP tại] tuần trước , hoa không thích làm việc tại lớp  K=2 N=2 M=2
+ok p24 [học ngoại động + PP] lan đang học bài ở nhà  K=2 N=2 M=2
+ok p25 [đại từ + chưa + nội động] anh ấy chưa nghỉ  K=1 N=1 M=1
+ok p26 [det + xưng hô + NP] các anh sinh viên đang học  K=1 N=1 M=1
+ok p27 [cd + xưng hô + NP có dem] hai anh giảng viên này không xem báo  K=1 N=1 M=1
+ok r01 [trật tự: tân ngữ lên đầu] sách đọc lan  N=0
+ok r02 [trật tự: SOV] lan sách đọc  N=0
+ok r03 [trật tự: phó từ đầu câu] đang lan đọc sách  N=0
+ok r04 [trật tự: phó từ cuối] lan đọc sách đang  N=0
+ok r05 [thiếu giới từ] hoa học nhà  N=0
+ok r06 [thiếu giới từ (có tân ngữ)] lan đọc sách thư viện  N=0
+ok r07 [thiếu đơn vị sau số từ] minh mượn hai sách  N=0
+ok r08 [thiếu tân ngữ] minh mượn  N=0
+ok r09 [thiếu dấu phẩy] hôm qua minh trả sách  N=0
+ok r10 [trạng ngữ thời gian ở cuối] minh trả sách hôm qua  N=0
+ok r11 [phủ định sai chỗ] lan đọc không sách  N=0
+ok r12 [phủ định trước phó từ thể] lan không đang đọc sách  N=0
+ok r13 [định từ + tên riêng] các lan đọc sách  N=0
+ok r14 [chỉ định từ + tên riêng] lan này đọc sách  N=0
+ok r15 [VP bổ ngữ có phó từ] nam thích đang đọc sách  N=0
+ok r16 [thiếu danh từ sau đơn vị] minh mượn cuốn  N=0
+ok r17 [dem trước adj] minh mượn sách này mới  N=0
+ok r18 [từ ngoài từ vựng] lan đang đọc truyện  N=0
+ok r19 [PP thiếu NP] lan đọc sách ở  N=0
+ok r20 [từ ngoài từ vựng (có)] thư viện có sách  N=0
+ok r21 [chủ ngữ là vật] sách mỉm cười  N=0
+ok r22 [NP trong PP không chỉ nơi chốn] lan đọc sách ở sách  N=0
+ok r23 [chủ ngữ chỉ nơi chốn] nhà đang nghỉ  N=0
+ok r24 [tân ngữ chỉ nơi chốn] lan đọc thư viện  N=0
+ok r25 [rất trước động từ không phải thích] minh rất mượn sách  N=0
+ok r26 [thiếu chủ ngữ] đang đọc sách  N=0
+ok r27 [thiếu động từ] lan đang sách  N=0
+ok r28 [tính từ trước danh từ] lan đọc mới sách  N=0
+ok r29 [số từ sau danh từ] minh mượn cuốn sách hai  N=0
+ok r30 [đơn vị không hợp danh từ] an mượn con sách  N=0
+ok r31 [thích thích] minh thích thích sách  N=0
+ok r32 [hai định từ] các các sinh viên đọc sách  N=0
+ok r33 [chỉ có trạng ngữ] hôm nay ,  N=0
+ok r34 [chuỗi rỗng]   N=0
+ok r35 [đại từ sau anh] anh anh ấy đang nghỉ  N=0
+
+TONG: cau tham do dat 27/27; chuoi sai bi bac bo 35/35

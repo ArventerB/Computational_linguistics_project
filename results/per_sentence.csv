@@ -1,0 +1,66 @@
+set;id;tokens;expected;returned;matched;missing;extra;duplicates;ok;meta
+seed;s01;lan|đang|mỉm cười;1;1;1;0;0;0;yes;h1
+seed;s02;các|sinh viên|đang|làm|bài;1;1;1;0;0;0;yes;h2,h3
+seed;s03;lan|đang|đọc|sách;1;1;1;0;0;0;yes;h2
+seed;s04;minh|mượn|hai|cuốn|sách|mới;1;1;1;0;0;0;yes;h2,h3
+seed;s05;hoa|đã|trả|sách;1;1;1;0;0;0;yes;h2
+seed;s06;anh|sinh viên|đó|rất|thích|đọc|sách;1;1;1;0;0;0;yes;h2,h3
+seed;s07;nam|đang|đọc|một|cuốn|sách|rất|hay;1;1;1;0;0;0;yes;h2,h3
+seed;s08;anh ấy|đang|tìm|một|cuốn|tạp chí|cũ;1;1;1;0;0;0;yes;h2,h3
+seed;s09;sáng nay|,|nam|học|bài|ở|thư viện;2;2;2;0;0;0;yes;h2,h4
+seed;s10;hôm qua|,|minh|mượn|sách|ở|thư viện;2;2;2;0;0;0;yes;h2,h4
+seed;s11;hoa|đang|học|ở|nhà;2;2;2;0;0;0;yes;h1,h4
+seed;s12;các|sinh viên|đang|đọc|sách|trong|thư viện;2;2;2;0;0;0;yes;h2,h3,h4
+seed;s13;lan|không|đọc|sách;1;1;1;0;0;0;yes;h2,h5
+seed;s14;minh|chưa|trả|sách;1;1;1;0;0;0;yes;h2,h5
+seed;s15;sinh viên|này|không|nộp|bài;1;1;1;0;0;0;yes;h2,h3,h5
+seed;s16;hôm nay|,|nam|nghỉ;1;1;1;0;0;0;yes;h1,h4
+seed;s17;sinh viên|này|mượn|một|cuốn|sách;1;1;1;0;0;0;yes;h2,h3
+seed;s18;an|tìm|ba|quyển|sách|cũ;1;1;1;0;0;0;yes;h2,h3
+seed;s19;tuần trước|,|minh|trả|tạp chí;1;1;1;0;0;0;yes;h2,h4
+seed;s20;nam|không|mượn|tờ|báo;1;1;1;0;0;0;yes;h2,h3,h5
+derived;s01_subst;lan|đang|làm việc;1;1;1;0;0;0;yes;subst,s01
+derived;s05_subst;hoa|đã|trả|máy tính;1;1;1;0;0;0;yes;subst,s05
+derived;s10_subst;hôm qua|,|minh|mượn|sách|ở|lớp;2;2;2;0;0;0;yes;subst,s10
+derived;s18_subst;an|tìm|ba|cuốn|sách|cũ;1;1;1;0;0;0;yes;subst,s18
+derived;s04_neg;minh|không|mượn|hai|cuốn|sách|mới;1;1;1;0;0;0;yes;neg,s04
+derived;s17_neg;sinh viên|này|chưa|mượn|một|cuốn|sách;1;1;1;0;0;0;yes;neg,s17
+derived;s19_neg;tuần trước|,|minh|chưa|trả|tạp chí;1;1;1;0;0;0;yes;neg,s19
+derived;s09_neg;sáng nay|,|nam|không|học|bài|ở|thư viện;2;2;2;0;0;0;yes;neg,s09
+derived;s02_time;sáng nay|,|các|sinh viên|đang|làm|bài;1;1;1;0;0;0;yes;time,s02
+derived;s13_time;tối qua|,|lan|không|đọc|sách;1;1;1;0;0;0;yes;time,s13
+derived;s11_time;hôm nay|,|hoa|đang|học|ở|nhà;2;2;2;0;0;0;yes;time,s11
+derived;s15_time;tuần trước|,|sinh viên|này|không|nộp|bài;1;1;1;0;0;0;yes;time,s15
+derived;s02_loc;các|sinh viên|đang|làm|bài|tại|lớp;2;2;2;0;0;0;yes;loc,s02
+derived;s05_loc;hoa|đã|trả|sách|ở|thư viện;2;2;2;0;0;0;yes;loc,s05
+derived;s14_loc;minh|chưa|trả|sách|tại|thư viện;2;2;2;0;0;0;yes;loc,s14
+derived;s07_loc;nam|đang|đọc|một|cuốn|sách|rất|hay|ở|thư viện;2;2;2;0;0;0;yes;loc,s07
+derived;s20_dem;nam|không|mượn|tờ|báo|này;1;1;1;0;0;0;yes;dem,s20
+derived;s18_dem;an|tìm|ba|quyển|sách|cũ|đó;1;1;1;0;0;0;yes;dem,s18
+derived;s04_dem;minh|mượn|hai|cuốn|sách|mới|này;1;1;1;0;0;0;yes;dem,s04
+derived;s12_dem;các|sinh viên|đang|đọc|sách|này|trong|thư viện;2;2;2;0;0;0;yes;dem,s12
+derived;s15_adjp;sinh viên|này|không|nộp|bài|khó;1;1;1;0;0;0;yes;adjp,s15
+derived;s19_adjp;tuần trước|,|minh|trả|tạp chí|cũ;1;1;1;0;0;0;yes;adjp,s19
+derived;s20_adjp;nam|không|mượn|tờ|báo|cũ;1;1;1;0;0;0;yes;adjp,s20
+derived;s10_adjp;hôm qua|,|minh|mượn|sách|mới|ở|thư viện;2;2;2;0;0;0;yes;adjp,s10
+tests;tc01;giảng viên|đang|làm việc|tại|thư viện;2;2;2;0;0;0;yes;ambiguous
+tests;tc02;anh|thủ thư|đó|rất|thích|đọc|sách|ở|thư viện;2;2;2;0;0;0;yes;ambiguous
+tests;tc03;tối qua|,|an|không|học|bài|ở|nhà;2;2;2;0;0;0;yes;ambiguous
+tests;tc04;minh|đã|không|mượn|sách|ở|thư viện;2;2;2;0;0;0;yes;ambiguous
+tests;tc05;thủ thư|đó|đang|tìm|hai|cuốn|sách|cũ|trong|thư viện;2;2;2;0;0;0;yes;ambiguous
+tests;tc06;an|mỉm cười|báo;0;0;0;0;0;0;yes;reject
+tests;tc07;an|xem|báo;1;1;1;0;0;0;yes;control
+tests;tc08;an|tìm|quyển|báo;0;0;0;0;0;0;yes;reject
+tests;tc09;an|tìm|quyển|sách;1;1;1;0;0;0;yes;control
+tests;tc10;lan|rất|đọc|sách;0;0;0;0;0;0;yes;reject
+tests;tc11;lan|đang|đọc|sách;1;1;1;0;0;0;yes;control
+tests;tc12;anh|sách|đang|nghỉ;0;0;0;0;0;0;yes;reject
+tests;tc13;anh|sinh viên|đang|nghỉ;1;1;1;0;0;0;yes;control
+tests;tc14;sách|mượn|minh;0;0;0;0;0;0;yes;reject
+tests;tc15;minh|mượn|sách;1;1;1;0;0;0;yes;control
+tests;tc16;an|học|nhà;0;0;0;0;0;0;yes;reject
+tests;tc17;an|học|ở|nhà;2;2;2;0;0;0;yes;ambiguous
+tests;tc18;minh|mượn|hai|sách;0;0;0;0;0;0;yes;reject
+tests;tc19;minh|mượn|hai|cuốn|sách;1;1;1;0;0;0;yes;control
+tests;tc20;lan|không|đã|đọc|sách;0;0;0;0;0;0;yes;reject
+tests;tc21;lan|đã|không|đọc|sách;1;1;1;0;0;0;yes;control

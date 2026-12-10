@@ -1,0 +1,15 @@
+PASS  Chuoi la cua moi cay chuan = Tokens
+PASS  Moi token co trong entry/2 (tru dau phay)
+PASS  Moi nhan cay thuoc tap nhan cho phep
+PASS  Moi cap un-n trong cay co trong unit_for/2
+PASS  Khong co cay chuan trung lap trong cung mot muc
+PASS  Id derived duy nhat
+PASS  Id test_case duy nhat
+PASS  ParentId cua derived ton tai trong corpus_seed
+PASS  Transform thuoc {subst,neg,time,loc,dem,adjp}
+PASS  derived >= 18 ban ghi (khong tinh s16_neg, s03_loc)
+PASS  Moi phep bien doi >= 3 cau goc khac nhau
+PASS  tests: >= 3 cau mo ho (>= 2 cay ky vong)
+PASS  tests: >= 3 chuoi bi bac bo, moi chuoi co cau doi chung dung ngay sau
+PASS  Moi cau dat (thieu = 0, thua = 0)
+PASS  Khong co mo ho gia (cay trung trong ket qua findall)

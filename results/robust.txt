@@ -1,0 +1,167 @@
+=== (a) HOAN VI KHAC CAU GOC VAN DUOC NHAN (chi cau <= 8 token) ===
+  anh sinh viên rất thích đọc sách đó
+  các sinh viên này đang đọc sách trong thư viện
+  các sinh viên đang đọc sách trong thư viện này
+  hôm qua , minh mượn sách ở thư viện mới
+  một sinh viên chưa mượn cuốn sách này
+  một sinh viên mượn cuốn sách này
+  một sinh viên này chưa mượn cuốn sách
+  một sinh viên này mượn cuốn sách
+  sinh viên chưa mượn một cuốn sách này
+  sinh viên khó không nộp bài này
+  sinh viên khó này không nộp bài
+  sinh viên không nộp bài khó này
+  sinh viên không nộp bài này
+  sinh viên mượn một cuốn sách này
+  sinh viên này đang đọc các sách trong thư viện
+  sinh viên này đang đọc sách trong các thư viện
+  sinh viên đang làm bài tại các lớp
+  sinh viên đang làm các bài
+  sinh viên đang làm các bài tại lớp
+  sinh viên đang đọc các sách này trong thư viện
+  sinh viên đang đọc các sách trong thư viện
+  sinh viên đang đọc các sách trong thư viện này
+  sinh viên đang đọc sách này trong các thư viện
+  sinh viên đang đọc sách trong các thư viện
+  sinh viên đang đọc sách trong các thư viện này
+  sáng nay , sinh viên đang làm các bài
+  tuần trước , sinh viên không nộp bài này
+Tong: 27 chuoi
+Rieng tu cau hat giong: 8 chuoi
+  [hat giong] anh sinh viên rất thích đọc sách đó
+  [hat giong] một sinh viên mượn cuốn sách này
+  [hat giong] một sinh viên này mượn cuốn sách
+  [hat giong] sinh viên không nộp bài này
+  [hat giong] sinh viên mượn một cuốn sách này
+  [hat giong] sinh viên đang làm các bài
+  [hat giong] sinh viên đang đọc các sách trong thư viện
+  [hat giong] sinh viên đang đọc sách trong các thư viện
+
+=== (b) XOA 1 TOKEN VAN DUOC NHAN ===
+  an tìm ba cuốn sách
+  an tìm ba quyển sách
+  an tìm ba quyển sách cũ
+  an tìm ba quyển sách đó
+  an tìm cuốn sách cũ
+  an tìm quyển sách cũ
+  an tìm quyển sách cũ đó
+  anh sinh viên rất thích đọc sách
+  anh sinh viên đó rất thích sách
+  anh sinh viên đó thích đọc sách
+  anh ấy tìm một cuốn tạp chí cũ
+  anh ấy đang tìm cuốn tạp chí cũ
+  anh ấy đang tìm một cuốn tạp chí
+  các sinh viên làm bài
+  các sinh viên làm bài tại lớp
+  các sinh viên đang đọc sách trong thư viện
+  các sinh viên đọc sách này trong thư viện
+  các sinh viên đọc sách trong thư viện
+  hoa học ở nhà
+  hoa trả máy tính
+  hoa trả sách
+  hoa trả sách ở thư viện
+  hôm nay , hoa học ở nhà
+  hôm qua , minh mượn sách ở thư viện
+  lan làm việc
+  lan mỉm cười
+  lan đọc sách
+  minh không mượn cuốn sách mới
+  minh không mượn hai cuốn sách
+  minh mượn cuốn sách mới
+  minh mượn cuốn sách mới này
+  minh mượn hai cuốn sách
+  minh mượn hai cuốn sách mới
+  minh mượn hai cuốn sách này
+  minh trả sách
+  minh trả sách tại thư viện
+  nam không mượn báo
+  nam không mượn báo cũ
+  nam không mượn báo này
+  nam không mượn tờ báo
+  nam mượn tờ báo
+  nam mượn tờ báo cũ
+  nam mượn tờ báo này
+  nam đang đọc cuốn sách rất hay
+  nam đang đọc cuốn sách rất hay ở thư viện
+  nam đang đọc một cuốn sách hay
+  nam đang đọc một cuốn sách hay ở thư viện
+  nam đọc một cuốn sách rất hay
+  nam đọc một cuốn sách rất hay ở thư viện
+  sinh viên chưa mượn một cuốn sách
+  sinh viên không nộp bài
+  sinh viên không nộp bài khó
+  sinh viên mượn một cuốn sách
+  sinh viên này chưa mượn cuốn sách
+  sinh viên này không nộp bài
+  sinh viên này mượn cuốn sách
+  sinh viên này mượn một cuốn sách
+  sinh viên này nộp bài
+  sinh viên này nộp bài khó
+  sinh viên đang làm bài
+  sinh viên đang làm bài tại lớp
+  sinh viên đang đọc sách này trong thư viện
+  sinh viên đang đọc sách trong thư viện
+  sinh viên đó rất thích đọc sách
+  sáng nay , các sinh viên làm bài
+  sáng nay , nam học bài ở thư viện
+  sáng nay , nam học ở thư viện
+  sáng nay , nam không học ở thư viện
+  sáng nay , sinh viên đang làm bài
+  tuần trước , minh trả tạp chí
+  tuần trước , sinh viên không nộp bài
+  tuần trước , sinh viên này nộp bài
+  tối qua , lan đọc sách
+Tong: 73 chuoi
+
+=== (c) THAY 1 TOKEN BANG TU NGOAI TU VUNG ===
+267 chuoi, 0 chuoi duoc nhan (ky vong 0)
+
+=== (d) SO CAU VAN PHAM SINH RA THEO DO DAI ===
+  do dai 2: 36 cau
+  do dai 3: 1490 cau
+  do dai 4: 21985 cau
+  do dai 5: 221719 cau
+  do dai 6: 1897865 cau
+
+=== (e) 40 CAU NGAU NHIEN DO DAI 4-6 DE DOC SOAT ===
+(rut tu 2141569 cau)
+  an làm ba sinh viên trong nhà
+  những thủ thư thích anh sinh viên cũ
+  thủ thư khó không nộp một máy tính
+  sinh viên này rất thích giảng viên cũ
+  hai giảng viên nộp sách tại lớp
+  các sinh viên xem cuốn tạp chí đó
+  các sinh viên đang chưa thích an
+  hai thủ thư cũ đã nộp sách
+  sinh viên đọc bài trong những thư viện
+  minh làm cuốn tạp chí ở nhà
+  thủ thư mới đó chưa tìm nam
+  anh ấy đọc những bài ở thư viện
+  tối qua , các sinh viên thích lan
+  nam nộp ba giảng viên
+  giảng viên này đã đọc ba sinh viên
+  hoa đang nộp ba giảng viên hay
+  anh ấy mỉm cười tại nhà cũ đó
+  nam mượn sinh viên tại lớp cũ
+  anh ấy thích an tại các lớp
+  nam không làm anh giảng viên này
+  nam đang xem mỗi báo mới
+  hai anh giảng viên không mượn bài
+  an không thích mượn mỗi thủ thư
+  mỗi anh sinh viên không mượn hoa
+  các thủ thư hay làm tạp chí
+  lan mượn những anh thủ thư đó
+  một sinh viên khó trả anh minh
+  an đã xem các máy tính này
+  mỗi sinh viên thích tạp chí trong nhà
+  hai anh sinh viên học bài mới
+  một sinh viên khó này làm bài
+  anh lan đã nghỉ tại nhà
+  sinh viên không làm máy tính ở thư viện
+  nam nộp nam ở thư viện cũ
+  sinh viên này tìm những báo
+  các thủ thư cũ mượn các báo
+  anh sinh viên đang đọc bài
+  những giảng viên đọc giảng viên rất cũ
+  an đọc báo hay trong thư viện
+  thủ thư hay không học báo hay
